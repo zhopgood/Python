@@ -1,0 +1,292 @@
+
+{
+
+"Alakazam": {
+    "name": "Alakazam",
+    "type": "Psychic",
+    "attack": 50,
+    "defense": 45,
+    "hp": 500,
+    "speed": 120,
+    "moves": {
+        "Psychic": {
+            "type": "Psychic",
+            "power": 90
+        }, "Psycho Cut": {
+            "type": "Psychic",
+            "power": 70
+        }, "Shadow Ball": {
+            "type": "Ghost",
+            "power": 80
+        }, "Focus Blast": {
+            "type":"Fighting",
+            "power": 120
+        }
+    }
+},
+
+"Gengar": {
+    "name": "Gengar",
+    "type": "Ghost",
+    "attack": 65,
+    "defense": 60,
+    "hp": 500,
+    "speed": 110,
+    "moves": {
+        "Shadow Ball": {
+            "type": "Ghost",
+            "power": 80
+        }, "Dark Pulse": {
+            "type": "Dark",
+            "power": 80
+        }, "Dream Eater": {
+            "type": "Psychic",
+            "power": 100
+        }, "Focus Blast": {
+            "type":"Fighting",
+            "power": 120
+        }
+    }
+},
+
+"Lapras": {
+    "name": "Lapras",
+    "type": "Water",
+    "attack": 85,
+    "defense": 80,
+    "hp": 1500,
+    "speed": 60,
+    "moves": {
+        "Ice Beam": {
+            "type": "Ice",
+            "power": 90
+        }, "Surf": {
+            "type": "Water",
+            "power": 95
+        }, "Hydro Pump": {
+            "type": "Water",
+            "power": 110
+        }, "Zen Headbutt": {
+            "type":"Psychic",
+            "power": 80
+        }
+    }
+},
+
+"Dragonite": {
+    "name": "Dragonite",
+    "type": "Dragon",
+    "attack": 134,
+    "defense": 95,
+    "hp": 1100,
+    "speed": 80,
+    "moves": {
+        "Dragon Rush": {
+            "type": "Dragon",
+            "power": 100
+        }, "Rock Slide": {
+            "type": "Rock",
+            "power": 75
+        }, "Wing Attack": {
+            "type": "Flying",
+            "power": 60
+        }, "Extreme Speed": {
+            "type":"Normal",
+            "power": 80
+        }
+    }
+},
+
+"Jolteon": {
+    "name": "Jolteon",
+    "type": "Electric",
+    "attack": 65,
+    "defense": 60,
+    "hp": 970,
+    "speed": 130,
+    "moves": {
+        "Thunderbolt": {
+            "type": "Electric",
+            "power": 90
+        }, "Thunder": {
+            "type": "Electric",
+            "power": 110
+        }, "Headbutt": {
+            "type": "Normal",
+            "power": 70
+        }, "Quick Attack": {
+            "type":"Normal",
+            "power": 40
+        }
+    }
+},
+
+"Snorlax": {
+    "name": "Snorlax",
+    "type": "Normal",
+    "attack": 110,
+    "defense": 65,
+    "hp": 1600,
+    "speed": 30,
+    "moves": {
+        "Body Slam": {
+            "type": "Normal",
+            "power": 85
+        }, "Crunch": {
+            "type": "Dark",
+            "power": 80
+        }, "High Horsepower": {
+            "type": "Ground",
+            "power": 95
+        }, "Hammer Arm": {
+            "type":"Fighting",
+            "power": 100
+        }
+    }
+},
+
+"Chansey": {
+    "name": "Chansey",
+    "type": "Normal",
+    "attack": 5,
+    "defense": 5,
+    "hp": 2000,
+    "speed": 50,
+    "moves": {
+        "Body Slam": {
+            "type": "Normal",
+            "power": 85
+        }, "Thunder Punch": {
+            "type": "Electric",
+            "power": 75
+        }, "Zen Headbutt": {
+            "type": "Psychic",
+            "power": 80
+        }, "Flamethrower": {
+            "type":"Fire",
+            "power": 90
+        }
+    }
+},
+
+"Rhydon": {
+    "name": "Rhydon",
+    "type": "Rock",
+    "attack": 130,
+    "defense": 120,
+    "hp": 1300,
+    "speed": 40,
+    "moves": {
+        "Earthquake": {
+            "type": "Ground",
+            "power": 100
+        }, "Rock Slide": {
+            "type": "Rock",
+            "power": 75
+        }, "Thunder Fang": {
+            "type": "Electric",
+            "power": 65
+        }, "Body Slam": {
+            "type":"Normal",
+            "power": 85
+        }
+    }
+},
+
+"Machamp": {
+    "name": "Machamp",
+    "type": "Fighting",
+    "attack": 130,
+    "defense": 80,
+    "hp": 1000,
+    "speed": 55,
+    "moves": {
+        "Brick Break": {
+            "type": "Fighting",
+            "power": 75
+        }, "Bulldoze": {
+            "type": "Ground",
+            "power": 60
+        }, "Ice Punch": {
+            "type": "Ice",
+            "power": 75
+        }, "Rock Tomb": {
+            "type":"Rock",
+            "power": 60
+        }
+    }
+},
+
+"Arcanine": {
+    "name": "Arcanine",
+    "type": "Fire",
+    "attack": 110,
+    "defense": 80,
+    "hp": 950,
+    "speed": 95,
+    "moves": {
+        "Flamethrower": {
+            "type": "Fire",
+            "power": 90
+        }, "Extreme Speed": {
+            "type": "Normal",
+            "power": 80
+        }, "Thunder Fang": {
+            "type": "Electric",
+            "power": 65
+        }, "Bulldoze": {
+            "type":"Ground",
+            "power": 60
+        }
+    }
+},
+
+"Venusaur": {
+    "name": "Venusaur",
+    "type": "Grass",
+    "attack": 82,
+    "defense": 83,
+    "hp": 1200,
+    "speed": 80,
+    "moves": {
+        "Razor Leaf": {
+            "type": "Grass",
+            "power": 55
+        }, "Bulldoze": {
+            "type": "Ground",
+            "power": 60
+        }, "Venoshock": {
+            "type": "Poison",
+            "power": 65
+        }, "Body Slam": {
+            "type":"Normal",
+            "power": 90
+        }
+    }
+},
+
+"Blastoise": {
+    "name": "Blastoise",
+    "type": "Water",
+    "attack": 83,
+    "defense": 100,
+    "hp": 1030,
+    "speed": 78,
+    "moves": {
+        "Hydro Pump": {
+            "type": "Water",
+            "power": 110
+        }, "Headbutt": {
+            "type": "Normal",
+            "power": 70
+        }, "Ice Punch": {
+            "type": "Ice",
+            "power": 75
+        }, "Rock Slide": {
+            "type":"Rock",
+            "power": 75
+        }
+    }
+}
+
+}
